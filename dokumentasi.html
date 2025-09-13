@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Dokumentasi Pembangunan Masjid Baitul Aziz - Galeri foto dan video progres pembangunan masjid di Desa Ncandi, Kabupaten Bima, NTB">
+    <meta name="keywords" content="dokumentasi, galeri foto, masjid baitul aziz, pembangunan, bima, ntb">
+    <title>Dokumentasi - Masjid Baitul Aziz</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <!-- AOS Animation -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Lightbox CSS -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/css/lightbox.min.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top" role="navigation" aria-label="Main navigation">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#" aria-label="Masjid Baitul Aziz - Home">
+                <i class="fas fa-mosque me-2" aria-hidden="true"></i>
+                Masjid Baitul Aziz
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto" role="menubar">
+                    <li class="nav-item" role="none">
+                        <a class="nav-link " href="index.html" role="menuitem" aria-current="page">Beranda</a>
+                    </li>
+                    <li class="nav-item" role="none">
+                        <a class="nav-link" href="tentang-kami.html" role="menuitem">Tentang Kami</a>
+                    </li>
+                    <li class="nav-item" role="none">
+                        <a class="nav-link" href="progres-pembangunan.html" role="menuitem">Progres Pembangunan</a>
+                    </li>
+                    <li class="nav-item" role="none">
+                        <a class="nav-link active" href="dokumentasi.html" role="menuitem">Dokumentasi</a>
+                    </li>
+                    <li class="nav-item" role="none">
+                        <a class="nav-link" href="donasi.html" role="menuitem">Donasi</a>
+                    </li>
+                    <li class="nav-item" role="none">
+                        <a class="nav-link" href="kontak.html" role="menuitem">Kontak</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center">
+                    <h1 class="page-title" data-aos="fade-up">Dokumentasi</h1>
+                    <nav aria-label="breadcrumb" data-aos="fade-up" data-aos-delay="200">
+                        <ol class="breadcrumb justify-content-center">
+                            <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+                            <li class="breadcrumb-item active">Dokumentasi</li>
+                        </ol>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Filter -->
+    <section class="gallery-filter py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center">
+                    <h2 class="section-title mb-4" data-aos="fade-up">
+                        <i class="fas fa-camera text-gradient me-3"></i>
+                        Galeri Dokumentasi
+                    </h2>
+                    <p class="lead mb-5" data-aos="fade-up" data-aos-delay="200">
+                        Dokumentasi visual perjalanan pembangunan Masjid Baitul Aziz dari awal hingga sekarang.
+                        Setiap foto menceritakan kisah dedikasi dan kerja keras dalam mewujudkan rumah Allah.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Filter Buttons -->
+            <div class="row mb-5">
+                <div class="col-12">
+                    <div class="filter-buttons text-center" data-aos="fade-up" data-aos-delay="300">
+                        <button class="filter-btn active" data-filter="all">
+                            <i class="fas fa-th me-2"></i>Semua
+                        </button>
+                        <button class="filter-btn" data-filter="groundbreaking">
+                            <i class="fas fa-shovel me-2"></i>Groundbreaking
+                        </button>
+                        <button class="filter-btn" data-filter="construction">
+                            <i class="fas fa-hard-hat me-2"></i>Pembangunan
+                        </button>
+                        <button class="filter-btn" data-filter="progress">
+                            <i class="fas fa-chart-line me-2"></i>Progres
+                        </button>
+                        <button class="filter-btn" data-filter="community">
+                            <i class="fas fa-users me-2"></i>Komunitas
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Photo Gallery -->
+    <section class="photo-gallery pb-5">
+        <div class="container">
+            <div class="gallery-grid" id="gallery-grid">
+                <!-- Groundbreaking Photos -->
+                <div class="gallery-item" data-category="construction" data-aos="fade-up">
+                    <div class="gallery-card">
+                        <div class="gallery-image">
+                            <img src="images/DokumentasiPekerjaan/31. Documentasi 31 Mei 2025_/Salinan WhatsApp Image 2025-06-01 at 23.18.09.jpeg"
+                                alt="Dokumentasi 31 Mei 2025" class="img-fluid" loading="lazy">
+                            <div class="gallery-overlay">
+                                <div class="gallery-content">
+                                    <h5>Dokumentasi Pembangunan</h5>
+                                    <p>31 Mei 2025</p>
+                                    <a href="images/DokumentasiPekerjaan/31. Documentasi 31 Mei 2025_/Salinan WhatsApp Image 2025-06-01 at 23.18.09.jpeg"
+                                        data-lightbox="gallery" data-title="Dokumentasi Pembangunan - 31 Mei 2025">
+                                        <i class="fas fa-search-plus"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="construction" data-aos="fade-up" data-aos-delay="100">
+                    <div class="gallery-card">
+                        <div class="gallery-image">
+                            <img src="images/DokumentasiPekerjaan/30. Documentasi 30 Mei 2025_/WhatsApp Image 2025-05-30 at 15.25.09.jpeg"
+                                alt="Dokumentasi 30 Mei 2025" class="img-fluid" loading="lazy">
+                            <div class="gallery-overlay">
+                                <div class="gallery-content">
+                                    <h5>Progress Pembangunan</h5>
+                                    <p>30 Mei 2025</p>
+                                    <a href="images/DokumentasiPekerjaan/30. Documentasi 30 Mei 2025_/WhatsApp Image 2025-05-30 at 15.25.09.jpeg"
+                                        data-lightbox="gallery" data-title="Progress Pembangunan - 30 Mei 2025">
+                                        <i class="fas fa-search-plus"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Construction Photos -->
+                <div class="gallery-item" data-category="construction" data-aos="fade-up" data-aos-delay="200">
+                    <div class="gallery-card">
+                        <div class="gallery-image">
+                            <img src="images/DokumentasiPekerjaan/29. Documentasi 29 Mei 2025_/WhatsApp Image 2025-05-29 at 12.43.43.jpeg"
+                                alt="Dokumentasi 29 Mei 2025" loading="lazy">
+                            <div class="gallery-overlay">
+                                <div class="gallery-content">
+                                    <h5>Dokumentasi Pembangunan</h5>
+                                    <p>29 Mei 2025</p>
+                                    <a href="images/DokumentasiPekerjaan/29. Documentasi 29 Mei 2025_/WhatsApp Image 2025-05-29 at 12.43.43.jpeg"
+                                        data-lightbox="gallery" data-title="Dokumentasi Pembangunan - 29 Mei 2025">
+                                        <i class="fas fa-search-plus"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="construction" data-aos="fade-up" data-aos-delay="300">
+                    <div class="gallery-card">
+                        <div class="gallery-image">
+                            <img src="images/DokumentasiPekerjaan/28. Documentasi 28 Mei 2025_/WhatsApp Image 2025-05-28 at 17.01.42.jpeg"
+                                alt="Dokumentasi 28 Mei 2025" loading="lazy">
+                            <div class="gallery-overlay">
+                                <div class="gallery-content">
+                                    <h5>Progress Konstruksi</h5>
+                                    <p>28 Mei 2025</p>
+                                    <a href="images/DokumentasiPekerjaan/28. Documentasi 28 Mei 2025_/WhatsApp Image 2025-05-28 at 17.01.42.jpeg"
+                                        data-lightbox="gallery" data-title="Progress Konstruksi - 28 Mei 2025">
+                                        <i class="fas fa-search-plus"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Progress Photos -->
+                <div class="gallery-item" data-category="progress" data-aos="fade-up" data-aos-delay="400">
+                    <div class="gallery-card">
+                        <div class="gallery-image">
+                            <img src="https://via.placeholder.com/400x300/696969/FFFFFF?text=Pondasi+Batu+Kali"
+                                alt="Pondasi Batu Kali" loading="lazy">
+                            <div class="gallery-overlay">
+                                <div class="gallery-content">
+                                    <h5>Pondasi Batu Kali</h5>
+                                    <p>Juli 2025</p>
+                                    <a href="https://via.placeholder.com/800x600/696969/FFFFFF?text=Pondasi+Batu+Kali"
+                                        data-lightbox="gallery" data-title="Pondasi Batu Kali - Juli 2025">
+                                        <i class="fas fa-search-plus"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="progress" data-aos="fade-up" data-aos-delay="500">
+                    <div class="gallery-card">
+                        <div class="gallery-image">
+                            <img src="https://via.placeholder.com/400x300/708090/FFFFFF?text=Aerial+View"
+                                alt="Aerial View" loading="lazy">
+                            <div class="gallery-overlay">
+                                <div class="gallery-content">
+                                    <h5>Dokumentasi Drone</h5>
+                                    <p>Agustus 2025</p>
+                                    <a href="https://via.placeholder.com/800x600/708090/FFFFFF?text=Aerial+View"
+                                        data-lightbox="gallery" data-title="Dokumentasi Drone - Agustus 2025">
+                                        <i class="fas fa-search-plus"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Community Photos -->
+                <div class="gallery-item" data-category="community" data-aos="fade-up" data-aos-delay="600">
+                    <div class="gallery-card">
+                        <div class="gallery-image">
+                            <img src="https://via.placeholder.com/400x300/32CD32/FFFFFF?text=Gotong+Royong"
+                                alt="Gotong Royong" loading="lazy">
+                            <div class="gallery-overlay">
+                                <div class="gallery-content">
+                                    <h5>Gotong Royong Masyarakat</h5>
+                                    <p>Juni 2025</p>
+                                    <a href="https://via.placeholder.com/800x600/32CD32/FFFFFF?text=Gotong+Royong"
+                                        data-lightbox="gallery" data-title="Gotong Royong Masyarakat - Juni 2025">
+                                        <i class="fas fa-search-plus"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="community" data-aos="fade-up" data-aos-delay="700">
+                    <div class="gallery-card">
+                        <div class="gallery-image">
+                            <img src="https://via.placeholder.com/400x300/FF6347/FFFFFF?text=Kunjungan+Donatur"
+                                alt="Kunjungan Donatur" loading="lazy">
+                            <div class="gallery-overlay">
+                                <div class="gallery-content">
+                                    <h5>Kunjungan Donatur</h5>
+                                    <p>Juli 2025</p>
+                                    <a href="https://via.placeholder.com/800x600/FF6347/FFFFFF?text=Kunjungan+Donatur"
+                                        data-lightbox="gallery" data-title="Kunjungan Donatur - Juli 2025">
+                                        <i class="fas fa-search-plus"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Additional Photos -->
+                <div class="gallery-item" data-category="construction" data-aos="fade-up" data-aos-delay="800">
+                    <div class="gallery-card">
+                        <div class="gallery-image">
+                            <img src="https://via.placeholder.com/400x300/B8860B/FFFFFF?text=Pengukuran+Lahan"
+                                alt="Pengukuran Lahan" loading="lazy">
+                            <div class="gallery-overlay">
+                                <div class="gallery-content">
+                                    <h5>Pengukuran Lahan</h5>
+                                    <p>April 2025</p>
+                                    <a href="https://via.placeholder.com/800x600/B8860B/FFFFFF?text=Pengukuran+Lahan"
+                                        data-lightbox="gallery" data-title="Pengukuran Lahan - April 2025">
+                                        <i class="fas fa-search-plus"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="progress" data-aos="fade-up" data-aos-delay="900">
+                    <div class="gallery-card">
+                        <div class="gallery-image">
+                            <img src="https://via.placeholder.com/400x300/20B2AA/FFFFFF?text=Progres+Mingguan"
+                                alt="Progres Mingguan" loading="lazy">
+                            <div class="gallery-overlay">
+                                <div class="gallery-content">
+                                    <h5>Laporan Progres Mingguan</h5>
+                                    <p>Agustus 2025</p>
+                                    <a href="https://via.placeholder.com/800x600/20B2AA/FFFFFF?text=Progres+Mingguan"
+                                        data-lightbox="gallery" data-title="Laporan Progres Mingguan - Agustus 2025">
+                                        <i class="fas fa-search-plus"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Load More Button -->
+            <div class="row mt-5">
+                <div class="col-12 text-center">
+                    <button class="btn btn-outline-primary btn-lg" id="loadMoreBtn" data-aos="fade-up">
+                        <i class="fas fa-plus me-2"></i>
+                        Muat Lebih Banyak
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Section -->
+    <section class="video-section py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mb-5">
+                    <h2 class="section-title" data-aos="fade-up">
+                        <i class="fas fa-video text-gradient me-3"></i>
+                        Video Dokumentasi
+                    </h2>
+                </div>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-6" data-aos="fade-up">
+                    <div class="video-card">
+                        <div class="video-thumbnail">
+                            <img src="https://via.placeholder.com/600x400/4169E1/FFFFFF?text=Groundbreaking+Video"
+                                alt="Groundbreaking Video">
+                            <div class="video-play-btn" data-bs-toggle="modal" data-bs-target="#videoModal1">
+                                <i class="fas fa-play"></i>
+                            </div>
+                        </div>
+                        <div class="video-info">
+                            <h4>Groundbreaking Ceremony</h4>
+                            <p>Dokumentasi lengkap acara peletakan batu pertama pembangunan Masjid Baitul Aziz</p>
+                            <div class="video-meta">
+                                <span><i class="fas fa-calendar me-2"></i>15 Mei 2025</span>
+                                <span><i class="fas fa-clock me-2"></i>5:30</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="video-card">
+                        <div class="video-thumbnail">
+                            <img src="https://via.placeholder.com/600x400/228B22/FFFFFF?text=Progress+Timelapse"
+                                alt="Progress Timelapse">
+                            <div class="video-play-btn" data-bs-toggle="modal" data-bs-target="#videoModal2">
+                                <i class="fas fa-play"></i>
+                            </div>
+                        </div>
+                        <div class="video-info">
+                            <h4>Timelapse Pembangunan</h4>
+                            <p>Rekaman timelapse progres pembangunan dari Mei hingga Agustus 2025</p>
+                            <div class="video-meta">
+                                <span><i class="fas fa-calendar me-2"></i>Agustus 2025</span>
+                                <span><i class="fas fa-clock me-2"></i>3:45</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Video Modals -->
+    <div class="modal fade" id="videoModal1" tabindex="-1">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Groundbreaking Ceremony</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="ratio ratio-16x9">
+                        <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" allowfullscreen></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="videoModal2" tabindex="-1">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Timelapse Pembangunan</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="ratio ratio-16x9">
+                        <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" allowfullscreen></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <h5 class="mb-3">
+                        <i class="fas fa-mosque me-2"></i>
+                        Masjid Baitul Aziz
+                    </h5>
+                    <p class="mb-3">Membangun Rumah Allah untuk Masyarakat yang Berakhlak Mulia.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <h5 class="mb-3">Kontak</h5>
+                    <div class="contact-info">
+                        <p><i class="fas fa-map-marker-alt me-2"></i>Jalan Lintas Sumbawa, Desa Ncandi, Kabupaten Bima,
+                            NTB 84111</p>
+                        <p><i class="fas fa-phone me-2"></i>0812-8535-194 (Alamsyah)</p>
+                        <p><i class="fas fa-phone me-2"></i>0811-1793-26 (Subhan)</p>
+                        <p><i class="fas fa-envelope me-2"></i>baitul.azis.id@gmail.com</p>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <h5 class="mb-3">Menu</h5>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="tentang-kami.html">Tentang Kami</a></li>
+                        <li><a href="progres-pembangunan.html">Progres Pembangunan</a></li>
+                        <li><a href="dokumentasi.html">Dokumentasi</a></li>
+                        <li><a href="donasi.html">Donasi</a></li>
+                        <li><a href="kontak.html">Kontak</a></li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="row">
+                <div class="col-12 text-center">
+                    <p class="mb-0">&copy; 2025 Masjid Baitul Aziz. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- AOS Animation -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <!-- Lightbox JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/js/lightbox.min.js"></script>
+    <!-- Custom JS -->
+    <script src="js/main.js"></script>
+
+    <script>
+        // Gallery Filter Functionality
+        document.addEventListener('DOMContentLoaded', function () {
+            const filterButtons = document.querySelectorAll('.filter-btn');
+            const galleryItems = document.querySelectorAll('.gallery-item');
+
+            filterButtons.forEach(button => {
+                button.addEventListener('click', function () {
+                    // Remove active class from all buttons
+                    filterButtons.forEach(btn => btn.classList.remove('active'));
+                    // Add active class to clicked button
+                    this.classList.add('active');
+
+                    const filter = this.getAttribute('data-filter');
+
+                    galleryItems.forEach(item => {
+                        if (filter === 'all' || item.getAttribute('data-category') === filter) {
+                            item.style.display = 'block';
+                            item.style.animation = 'fadeInUp 0.5s ease';
+                        } else {
+                            item.style.display = 'none';
+                        }
+                    });
+                });
+            });
+
+            // Load More Functionality
+            const loadMoreBtn = document.getElementById('loadMoreBtn');
+            if (loadMoreBtn) {
+                loadMoreBtn.addEventListener('click', function () {
+                    // Simulate loading more images
+                    this.innerHTML = '<i class="fas fa-spinner fa-spin me-2"></i>Memuat...';
+
+                    setTimeout(() => {
+                        this.innerHTML = '<i class="fas fa-check me-2"></i>Semua foto telah dimuat';
+                        this.disabled = true;
+                    }, 2000);
+                });
+            }
+        });
+    </script>
+</body>
+
+</html>
