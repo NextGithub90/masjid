@@ -366,7 +366,9 @@ img[loading="lazy"]:not([src]) {
   position: relative;
   display: inline-block;
 }
-
+.cb {
+  color: #aeaeae;
+}
 .section-title::after {
   content: "";
   position: absolute;
@@ -756,7 +758,6 @@ img[loading="lazy"]:not([src]) {
 
 .contact-info p {
   margin-bottom: 0.8rem;
-  display: flex;
   align-items: center;
 }
 
@@ -2124,6 +2125,15 @@ img[loading="lazy"]:not([src]) {
 }
 
 @media (max-width: 576px) {
+  .contents {
+    min-height: 341px !important;
+  }
+  .ct {
+    height: 600px;
+  }
+  .imgg {
+    height: 196% !important;
+  }
   .gallery-grid {
     grid-template-columns: 1fr;
   }
@@ -2833,7 +2843,7 @@ img[loading="lazy"]:not([src]) {
 }
 
 .team-card::before {
-  content: '';
+  content: "";
   position: absolute;
   top: 0;
   left: -100%;
@@ -2877,7 +2887,7 @@ img[loading="lazy"]:not([src]) {
 }
 
 .team-avatar::after {
-  content: '';
+  content: "";
   position: absolute;
   top: -2px;
   left: -2px;
@@ -2896,8 +2906,12 @@ img[loading="lazy"]:not([src]) {
 }
 
 @keyframes rotate {
-  0% { transform: rotate(0deg); }
-  100% { transform: rotate(360deg); }
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
 }
 
 .team-info h5 {
@@ -2951,7 +2965,7 @@ img[loading="lazy"]:not([src]) {
 }
 
 .contact-btn::before {
-  content: '';
+  content: "";
   position: absolute;
   top: 0;
   left: -100%;
@@ -2978,8 +2992,13 @@ img[loading="lazy"]:not([src]) {
 }
 
 @keyframes pulse {
-  0%, 100% { transform: translateY(-3px) scale(1.05); }
-  50% { transform: translateY(-3px) scale(1.08); }
+  0%,
+  100% {
+    transform: translateY(-3px) scale(1.05);
+  }
+  50% {
+    transform: translateY(-3px) scale(1.08);
+  }
 }
 
 .contact-btn i {

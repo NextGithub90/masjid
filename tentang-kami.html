@@ -304,45 +304,59 @@
     </section>
 
     <!-- Footer -->
-    <footer class="footer py-5">
+    <footer class="footer py-5" role="contentinfo" aria-label="Footer">
         <div class="container">
             <div class="row g-4">
                 <div class="col-lg-4">
                     <h5 class="mb-3">
-                        <i class="fas fa-mosque me-2"></i>
+                        <i class="fas fa-mosque me-2" aria-hidden="true"></i>
                         Masjid Baitul Aziz
                     </h5>
                     <p class="mb-3">Membangun Rumah Allah untuk Masyarakat yang Berakhlak Mulia.</p>
-                    <div class="social-links">
-                        <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
-                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
-                        <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
-                        <a href="#" class="social-link"><i class="fab fa-whatsapp"></i></a>
+                    <div class="social-links" role="list" aria-label="Media sosial">
+                        <a href="https://www.facebook.com/share/1HGkDVnJ7h/" class="social-link" role="listitem" aria-label="Facebook Masjid Baitul Aziz" target="_blank" rel="noopener">
+                            <i class="fab fa-facebook" aria-hidden="true"></i>
+                        </a>
+                        <a href="#" class="social-link" role="listitem" aria-label="Instagram Masjid Baitul Aziz">
+                            <i class="fab fa-instagram" aria-hidden="true"></i>
+                        </a>
+                        <a href="#" class="social-link" role="listitem" aria-label="YouTube Masjid Baitul Aziz">
+                            <i class="fab fa-youtube" aria-hidden="true"></i>
+                        </a>
+                        <a href="#" class="social-link" role="listitem" aria-label="WhatsApp Masjid Baitul Aziz">
+                            <i class="fab fa-whatsapp" aria-hidden="true"></i>
+                        </a>
                     </div>
                 </div>
                 <div class="col-lg-4">
                     <h5 class="mb-3">Kontak</h5>
-                    <div class="contact-info">
-                        <p><i class="fas fa-map-marker-alt me-2"></i>Jalan Lintas Sumbawa, Desa Ncandi, Kabupaten Bima,
-                            NTB 84111</p>
-                        <p><i class="fas fa-phone me-2"></i>0812-8535-194 (Alamsyah)</p>
-                        <p><i class="fas fa-phone me-2"></i>0811-1793-26 (Subhan)</p>
-                        <p><i class="fas fa-envelope me-2"></i>baitul.azis.id@gmail.com</p>
-                    </div>
+                    <address class="contact-info">
+                        <p><i class="fas fa-map-marker-alt me-2" aria-hidden="true"></i>Jalan Lintas Sumbawa, Desa
+                            Ncandi, Kabupaten Bima, NTB 84111</p>
+                        <p><i class="fas fa-phone me-2" aria-hidden="true"></i><a
+                                href="tel:+6281260078000">0812-6007-8000
+                                (admin)</a></p>
+                        <p><i class="fas fa-phone me-2" aria-hidden="true"></i><a href="tel:+6281117932600">0811-1793-26
+                                (Subhan)</a></p>
+                        <p><i class="fas fa-envelope me-2" aria-hidden="true"></i><a
+                                href="mailto:baitul.azis.id@gmail.com">baitul.azis.id@gmail.com</a></p>
+                    </address>
                 </div>
                 <div class="col-lg-4">
                     <h5 class="mb-3">Menu</h5>
-                    <ul class="footer-links">
-                        <li><a href="index.html">Home</a></li>
-                        <li><a href="tentang-kami.html">Tentang Kami</a></li>
-                        <li><a href="progres-pembangunan.html">Progres Pembangunan</a></li>
-                        <li><a href="dokumentasi.html">Dokumentasi</a></li>
-                        <li><a href="donasi.html">Donasi</a></li>
-                        <li><a href="kontak.html">Kontak</a></li>
-                    </ul>
+                    <nav aria-label="Footer navigation">
+                        <ul class="footer-links">
+                            <li><a href="index.html" aria-current="page">Beranda</a></li>
+                            <li><a href="tentang-kami.html">Tentang Kami</a></li>
+                            <li><a href="progres-pembangunan.html">Progres Pembangunan</a></li>
+                            <li><a href="dokumentasi.html">Dokumentasi</a></li>
+                            <li><a href="donasi.html">Donasi</a></li>
+                            <li><a href="kontak.html">Kontak</a></li>
+                        </ul>
+                    </nav>
                 </div>
             </div>
-            <hr class="my-4">
+            <hr class="my-4" aria-hidden="true">
             <div class="row">
                 <div class="col-12 text-center">
                     <p class="mb-0">&copy; 2025 Masjid Baitul Aziz. All rights reserved.</p>

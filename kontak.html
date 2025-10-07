@@ -113,13 +113,14 @@
                         </div>
                         <h4>Telepon</h4>
                         <div class="phone-list">
+
                             <div class="phone-item">
-                                <strong>Alamsyah (Ketua Panitia)</strong>
-                                <a href="tel:08128535194">0812-8535-194</a>
+                                <strong> Pak Subhan (Ketua Yayasan)</strong>
+                                <a href="tel:081117932600">0811-1793-26</a>
                             </div>
                             <div class="phone-item">
-                                <strong>Subhan (Bendahara)</strong>
-                                <a href="tel:081117932600">0811-1793-26</a>
+                                <strong>Admin</strong>
+                                <a href="tel:0812-6007-8000">0812-6007-8000</a>
                             </div>
                         </div>
                     </div>
@@ -447,45 +448,59 @@
     </section>
 
     <!-- Footer -->
-    <footer class="footer py-5">
+    <footer class="footer py-5" role="contentinfo" aria-label="Footer">
         <div class="container">
             <div class="row g-4">
                 <div class="col-lg-4">
                     <h5 class="mb-3">
-                        <i class="fas fa-mosque me-2"></i>
+                        <i class="fas fa-mosque me-2" aria-hidden="true"></i>
                         Masjid Baitul Aziz
                     </h5>
                     <p class="mb-3">Membangun Rumah Allah untuk Masyarakat yang Berakhlak Mulia.</p>
-                    <div class="social-links">
-                        <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
-                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
-                        <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
-                        <a href="#" class="social-link"><i class="fab fa-whatsapp"></i></a>
+                    <div class="social-links" role="list" aria-label="Media sosial">
+                        <a href="https://www.facebook.com/share/1HGkDVnJ7h/" class="social-link" role="listitem" aria-label="Facebook Masjid Baitul Aziz" target="_blank" rel="noopener">
+                            <i class="fab fa-facebook" aria-hidden="true"></i>
+                        </a>
+                        <a href="https://www.instagram.com/baitul.azis?igsh=bmQweGlvcmk5dTlm" class="social-link" role="listitem" aria-label="Instagram Masjid Baitul Aziz" target="_blank" rel="noopener">
+                            <i class="fab fa-instagram" aria-hidden="true"></i>
+                        </a>
+                        <a href="#" class="social-link" role="listitem" aria-label="YouTube Masjid Baitul Aziz">
+                            <i class="fab fa-youtube" aria-hidden="true"></i>
+                        </a>
+                        <a href="#" class="social-link" role="listitem" aria-label="WhatsApp Masjid Baitul Aziz">
+                            <i class="fab fa-whatsapp" aria-hidden="true"></i>
+                        </a>
                     </div>
                 </div>
                 <div class="col-lg-4">
                     <h5 class="mb-3">Kontak</h5>
-                    <div class="contact-info">
-                        <p><i class="fas fa-map-marker-alt me-2"></i>Jalan Lintas Sumbawa, Desa Ncandi, Kabupaten Bima,
-                            NTB 84111</p>
-                        <p><i class="fas fa-phone me-2"></i>0812-8535-194 (Alamsyah)</p>
-                        <p><i class="fas fa-phone me-2"></i>0811-1793-26 (Subhan)</p>
-                        <p><i class="fas fa-envelope me-2"></i>baitul.azis.id@gmail.com</p>
-                    </div>
+                    <address class="contact-info">
+                        <p><i class="fas fa-map-marker-alt me-2" aria-hidden="true"></i>Jalan Lintas Sumbawa, Desa
+                            Ncandi, Kabupaten Bima, NTB 84111</p>
+                        <p><i class="fas fa-phone me-2" aria-hidden="true"></i><a
+                                href="tel:+6281260078000">0812-6007-8000
+                                (admin)</a></p>
+                        <p><i class="fas fa-phone me-2" aria-hidden="true"></i><a href="tel:+6281117932600">0811-1793-26
+                                (Subhan)</a></p>
+                        <p><i class="fas fa-envelope me-2" aria-hidden="true"></i><a
+                                href="mailto:baitul.azis.id@gmail.com">baitul.azis.id@gmail.com</a></p>
+                    </address>
                 </div>
                 <div class="col-lg-4">
                     <h5 class="mb-3">Menu</h5>
-                    <ul class="footer-links">
-                        <li><a href="index.html">Home</a></li>
-                        <li><a href="tentang-kami.html">Tentang Kami</a></li>
-                        <li><a href="progres-pembangunan.html">Progres Pembangunan</a></li>
-                        <li><a href="dokumentasi.html">Dokumentasi</a></li>
-                        <li><a href="donasi.html">Donasi</a></li>
-                        <li><a href="kontak.html">Kontak</a></li>
-                    </ul>
+                    <nav aria-label="Footer navigation">
+                        <ul class="footer-links">
+                            <li><a href="index.html" aria-current="page">Beranda</a></li>
+                            <li><a href="tentang-kami.html">Tentang Kami</a></li>
+                            <li><a href="progres-pembangunan.html">Progres Pembangunan</a></li>
+                            <li><a href="dokumentasi.html">Dokumentasi</a></li>
+                            <li><a href="donasi.html">Donasi</a></li>
+                            <li><a href="kontak.html">Kontak</a></li>
+                        </ul>
+                    </nav>
                 </div>
             </div>
-            <hr class="my-4">
+            <hr class="my-4" aria-hidden="true">
             <div class="row">
                 <div class="col-12 text-center">
                     <p class="mb-0">&copy; 2025 Masjid Baitul Aziz. All rights reserved.</p>
@@ -511,57 +526,39 @@
                     e.preventDefault();
 
                     // Get form data
-                    const formData = {
-                        name: document.getElementById('senderName').value,
-                        phone: document.getElementById('senderPhone').value,
-                        email: document.getElementById('senderEmail').value,
-                        subject: document.getElementById('messageSubject').value,
-                        message: document.getElementById('messageContent').value
-                    };
+                    const name = document.getElementById('senderName').value;
+                    const phone = document.getElementById('senderPhone').value;
+                    const email = document.getElementById('senderEmail').value;
+                    const subjectSelect = document.getElementById('messageSubject');
+                    const subjectText = subjectSelect.options[subjectSelect.selectedIndex].text;
+                    const messageContent = document.getElementById('messageContent').value;
 
-                    // Show loading state
+                    // Privacy check
+                    const privacyCheck = document.getElementById('privacyCheck');
+                    if (!privacyCheck.checked) {
+                        alert('Mohon setujui kebijakan privasi terlebih dahulu!');
+                        return;
+                    }
+
+                    // Show loading state and disable submit
                     const submitBtn = this.querySelector('button[type="submit"]');
                     const originalText = submitBtn.innerHTML;
-
-                    submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin me-2"></i>Mengirim...';
+                    submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin me-2"></i>Membuka WhatsApp...';
                     submitBtn.disabled = true;
 
-                    // Simulate form submission
+                    // Create WhatsApp message (properly encoded)
+                    const message = `Assalamu'alaikum,\n\nNama: ${name}\nTelepon: ${phone}\nEmail: ${email}\nSubjek: ${subjectText}\n\nPesan:\n${messageContent}\n\nBarakallahu fiikum`;
+                    const waUrl = `https://wa.me/628128535194?text=${encodeURIComponent(message)}`;
+
+                    // Redirect to WhatsApp immediately in a new tab
+                    window.open(waUrl, '_blank');
+
+                    // Reset form and restore button state shortly after
                     setTimeout(() => {
-                        // Show success message
-                        submitBtn.innerHTML = '<i class="fas fa-check me-2"></i>Pesan Terkirim!';
-                        submitBtn.classList.add('btn-success');
-                        submitBtn.classList.remove('btn-primary');
-
-                        // Create WhatsApp message
-                        const whatsappMessage = `Assalamu'alaikum,%0A%0ANama: ${formData.name}%0ATelepon: ${formData.phone}%0AEmail: ${formData.email}%0ASubjek: ${formData.subject}%0A%0APesan:%0A${formData.message}%0A%0ABarakallahu fiikum`;
-
-                        // Show option to send via WhatsApp
-                        setTimeout(() => {
-                            const whatsappBtn = document.createElement('a');
-                            whatsappBtn.href = `https://wa.me/628128535194?text=${whatsappMessage}`;
-                            whatsappBtn.target = '_blank';
-                            whatsappBtn.className = 'btn btn-success btn-sm ms-2';
-                            whatsappBtn.innerHTML = '<i class="fab fa-whatsapp me-1"></i>Kirim via WhatsApp';
-
-                            submitBtn.parentNode.appendChild(whatsappBtn);
-                        }, 1000);
-
-                        // Reset form after 5 seconds
-                        setTimeout(() => {
-                            this.reset();
-                            submitBtn.innerHTML = originalText;
-                            submitBtn.classList.remove('btn-success');
-                            submitBtn.classList.add('btn-primary');
-                            submitBtn.disabled = false;
-
-                            // Remove WhatsApp button
-                            const whatsappBtn = submitBtn.parentNode.querySelector('.btn-success.btn-sm');
-                            if (whatsappBtn) {
-                                whatsappBtn.remove();
-                            }
-                        }, 5000);
-                    }, 2000);
+                        contactForm.reset();
+                        submitBtn.innerHTML = originalText;
+                        submitBtn.disabled = false;
+                    }, 800);
                 });
             }
         });
